@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-10T11:10:05 IST" name="Default suite" finished-at="2026-03-10T11:11:18 IST" duration-ms="72550">
+    <groups>
+    </groups>
+    <test started-at="2026-03-10T11:10:05 IST" name="Default test" finished-at="2026-03-10T11:11:18 IST" duration-ms="72550">
+      <class name="testcases.Saucedemo_all_Testcase">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:05 IST" name="setupReport" finished-at="2026-03-10T11:10:05 IST" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="initialize_n_OpenBrowser(java.lang.reflect.Method)[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:05 IST" name="initialize_n_OpenBrowser" finished-at="2026-03-10T11:10:14 IST" duration-ms="8601" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testcases.Saucedemo_all_Testcase.login_Testcase() throws java.io.IOException,java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize_n_OpenBrowser -->
+        <test-method signature="login_Testcase()[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:14 IST" name="login_Testcase" finished-at="2026-03-10T11:10:24 IST" duration-ms="10253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_Testcase -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:24 IST" name="closeBrowser" finished-at="2026-03-10T11:10:26 IST" duration-ms="2146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initialize_n_OpenBrowser(java.lang.reflect.Method)[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:26 IST" name="initialize_n_OpenBrowser" finished-at="2026-03-10T11:10:34 IST" duration-ms="7308" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testcases.Saucedemo_all_Testcase.add_to_cart_testcase() throws java.io.IOException,java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize_n_OpenBrowser -->
+        <test-method signature="add_to_cart_testcase()[pri:2, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:34 IST" name="add_to_cart_testcase" finished-at="2026-03-10T11:10:45 IST" duration-ms="11026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_to_cart_testcase -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:45 IST" name="closeBrowser" finished-at="2026-03-10T11:10:47 IST" duration-ms="2350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initialize_n_OpenBrowser(java.lang.reflect.Method)[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:47 IST" name="initialize_n_OpenBrowser" finished-at="2026-03-10T11:10:53 IST" duration-ms="5752" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testcases.Saucedemo_all_Testcase.checkout_n_address_testcase() throws java.io.IOException,java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize_n_OpenBrowser -->
+        <test-method signature="checkout_n_address_testcase()[pri:3, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:10:53 IST" name="checkout_n_address_testcase" finished-at="2026-03-10T11:11:16 IST" duration-ms="23233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkout_n_address_testcase -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:11:16 IST" name="closeBrowser" finished-at="2026-03-10T11:11:18 IST" duration-ms="1832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:testcases.Saucedemo_all_Testcase@1cb346ea]" started-at="2026-03-10T11:11:18 IST" name="flushReport" finished-at="2026-03-10T11:11:19 IST" duration-ms="464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- testcases.Saucedemo_all_Testcase -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
